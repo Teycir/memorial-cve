@@ -1,0 +1,3 @@
+INITIAL_POLICY_CHECK "ALLOWED"
+REDIRECT_TARGET_POLICY_CHECK {"name":"Error","code":"egress_policy_blocked","message":"Metorial Magic Network: Remote URL is not allowed by the connection egress policy"}
+EXCHANGE_REDIRECT_RESULT {"access_token":"B","token_type":"Bearer","received":true}

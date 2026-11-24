@@ -1,0 +1,12 @@
+generated_utc=2026-11-24T16:41:23Z
+harness=source-harness @ 981990d00bc1cdd249825a50760da1c4df65ae92 (sparse)
+package_manager=bun 1.3.9 (upstream bun.lock is lockfileVersion 3; harness install regenerates lockfileVersion 1)
+declared_profile=axios=1.21.1 follow-redirects=1.16.3 (satisfies ^1.21.1 declared by oauth-utils/network; pinned via harness package.json overrides; run_id=20261124T163905Z)
+upstream_lockfile_profile=axios=1.20.0 follow-redirects=1.16.0 (matches upstream root override/bun.lock resolution; run_id=20261124T163924Z)
+upstream_metadata_conflict=workspace packages declare axios@^1.21.1 while upstream root override/bun.lock resolve axios@1.20.0/follow-redirects@1.16.0; both profiles reproduced MTR-002/MTR-003
+dependency_evidence_declared=EVIDENCE/dependency-versions-20261124T163905Z.log
+dependency_evidence_upstream=EVIDENCE/dependency-versions-20261124T163924Z.log
+assertion_evidence_declared=EVIDENCE/assertions-20261124T163905Z.log
+assertion_evidence_upstream=EVIDENCE/assertions-20261124T163924Z.log
+mock_image=node:20-bookworm-slim@sha256:2cf067cfed83d5ea958367df9f966191a942351a2df77d6f0193e162b5febfc0
+prisma_client=7.10.1 (generated into mcp-runtime/db/prisma/generated)

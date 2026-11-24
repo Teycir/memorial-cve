@@ -1,0 +1,57 @@
+# Local mock OAuth endpoints for MTR-002 / MTR-003 reproduction.
+# All traffic stays on these two /24 networks. No external calls.
+services:
+  mtr-a:
+    image: node:20-bookworm-slim@sha256:2cf067cfed83d5ea958367df9f966191a942351a2df77d6f0193e162b5febfc0
+    networks:
+      mtr-net:
+        ipv4_address: 198.51.100.10
+    environment:
+      ROLE: A
+      PORT: "80"
+      LOG_PATH: /logs/mtr-a.jsonl
+      RUN_ID: ${RUN_ID:-manual}
+    volumes:
+      - ../TESTS/mock:/mock:ro
+      - ./logs/${LOG_DIR:-manual}:/logs
+    command: node /mock/mock-oauth-server.js
+
+  mtr-b:
+    image: node:20-bookworm-slim@sha256:2cf067cfed83d5ea958367df9f966191a942351a2df77d6f0193e162b5febfc0
+    networks:
+      mtr-net:
+        ipv4_address: 198.51.100.20
+    environment:
+      ROLE: B
+      PORT: "80"
+      LOG_PATH: /logs/mtr-b.jsonl
+      RUN_ID: ${RUN_ID:-manual}
+    volumes:
+      - ../TESTS/mock:/mock:ro
+      - ./logs/${LOG_DIR:-manual}:/logs
+    command: node /mock/mock-oauth-server.js
+
+  mtr-c:
+    image: node:20-bookworm-slim@sha256:2cf067cfed83d5ea958367df9f966191a942351a2df77d6f0193e162b5febfc0
+    networks:
+      mtr-net-unicast:
+        ipv4_address: 1.1.1.2
+    environment:
+      ROLE: C
+      PORT: "80"
+      LOG_PATH: /logs/mtr-c.jsonl
+      RUN_ID: ${RUN_ID:-manual}
+    volumes:
+      - ../TESTS/mock:/mock:ro
+      - ./logs/${LOG_DIR:-manual}:/logs
+    command: node /mock/mock-oauth-server.js
+
+networks:
+  mtr-net:
+    ipam:
+      config:
+        - subnet: 198.51.100.0/24
+  mtr-net-unicast:
+    ipam:
+      config:
+        - subnet: 1.1.1.0/24

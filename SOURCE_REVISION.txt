@@ -1,0 +1,7 @@
+target_repo=https://github.com/metorial/metorial-platform
+pinned_commit=981990d00bc1cdd249825a50760da1c4df65ae92
+pinned_commit_date=2026-11-24T13:47:16+01:00
+branch=dev
+origin_main=c97b913626f22a99370da730bccec22799246310
+clone_path=/home/teycir/Repos/memorial-cve/source
+captured_utc=2026-11-24T14:11:34Z

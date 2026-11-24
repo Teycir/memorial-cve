@@ -1,0 +1,23 @@
+RUN_UTC 2026-11-24T14:38:37Z
+NODE_POLICY_RESOLUTION [{"address":"1.1.1.2","family":4}]
+TRANSPORT_IP 1.1.1.2 IS_PUBLIC true
+POLICY_CHECK_TRANSPORT_IP "NOT_BLOCKED"
+POLICY_CHECK_POLICY_IP {"name":"Error","code":"egress_policy_blocked","message":"Metorial Magic Network: Remote URL is not allowed by the connection egress policy"}
+ 95 |       entry => isPortAllowed(entry, port) && isAddressAllowed(address, entry.cidr)
+ 96 |     )
+ 97 |   );
+ 98 | 
+ 99 |   if (!isAllowed) {
+100 |     throw new ServiceError(
+                ^
+error: [@lowerdeck/error]: Metorial Magic Network: Remote URL is not allowed by the connection egress policy ({"status":400,"code":"egress_policy_blocked","message":"Metorial Magic Network: Remote URL is not allowed by the connection egress policy"})
+   error: [Function],
+  object: "ServiceError",
+ _parent: null,
+
+      at <anonymous> (/home/teycir/Repos/memorial-cve/source-harness/src/products/integrations/services/mcp-runtime/packages/network/src/network/egressPolicy.ts:100:11)
+      at async <anonymous> (/home/teycir/Repos/memorial-cve/source-harness/pocs/mtr001-resolver-mismatch.ts:61:11)
+      at async <anonymous> (/home/teycir/Repos/memorial-cve/source-harness/src/lib/http/ssrf/src/index.ts:63:11)
+
+Bun v1.3.9 (Linux x64)
+END_UTC 2026-11-24T14:38:37Z

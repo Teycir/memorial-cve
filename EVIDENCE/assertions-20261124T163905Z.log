@@ -1,0 +1,19 @@
+run_id=20261124T163905Z
+dependency_profile=declared
+PASS  mtr002 refresh ok
+PASS  mtr002 refresh got token B
+PASS  mtr002 policy check blocked
+PASS  mtr002 exchange blocked
+PASS  mtr002b allowed at connect
+PASS  mtr002b refresh at connect ok
+PASS  mtr002b blocked after tighten
+PASS  mtr002b refresh after still ok
+PASS  mtr002b refresh after got token B
+PASS  mtr003 initial allowed
+PASS  mtr003 redirect target blocked
+PASS  mtr003 exchange got token B
+PASS  mtr-a current run saw redirect endpoint
+PASS  mtr-b current run saw mtr002 pair
+PASS  mtr-b current run saw mtr002b pair (2)
+PASS  mtr-b current run saw mtr003 pair
+ALL ASSERTIONS PASSED

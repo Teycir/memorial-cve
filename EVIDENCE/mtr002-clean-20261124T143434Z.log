@@ -1,0 +1,6 @@
+RUN_UTC 2026-11-24T14:34:34Z
+REFRESH_RESULT {"ok":true,"response":{"access_token":"B","token_type":"Bearer","received":true}}
+POLICY_CHECK_B {"name":"Error","code":"egress_policy_blocked","message":"Metorial Magic Network: Remote URL is not allowed by the connection egress policy"}
+[shuttle:oauth] token exchange failed {"tokenEndpoint":"http://198.51.100.20/token","clientId":"mtr-client-002","authMethod":"client_secret_post","registeredAuthMethod":"client_secret_post","providerSupportedAuthMethods":["client_secret_post"],"hasClientSecret":true,"redirectUri":"http://localhost/callback","usedPkce":false,"resource":null,"status":400,"oauthCode":null,"providerErrorDescription":null,"errorMessage":"[@lowerdeck/error]: Metorial Magic Network: Remote URL is not allowed by the connection egress policy ({\"status\":400,\"code\":\"egress_policy_blocked\",\"message\":\"Metorial Magic Network: Remote URL is not allowed by the connection egress policy\"})"}
+EXCHANGE_B {"name":"Error","code":"oauth_token_exchange_failed","message":"OAuth token exchange failed (HTTP 400)"}
+END_UTC 2026-11-24T14:34:34Z

@@ -1,0 +1,8 @@
+RUN_UTC 2026-11-24T14:39:22Z
+NODE_POLICY_RESOLUTION [{"address":"127.0.0.1","family":4}]
+TRANSPORT_IP 1.1.1.2 IS_PUBLIC true
+POLICY_CHECK_TRANSPORT_IP {"name":"Error","code":"egress_policy_blocked","message":"Metorial Magic Network: Remote URL is not allowed by the connection egress policy"}
+POLICY_CHECK_POLICY_IP "ALLOWED"
+SAFEFETCH_STATUS 200
+SAFEFETCH_BODY {"access_token":"C","token_type":"Bearer","received":true}
+END_UTC 2026-11-24T14:39:22Z

@@ -1,0 +1,4 @@
+POLICY_AT_CONNECT "ALLOWED"
+REFRESH_AT_CONNECT {"ok":true,"response":{"access_token":"B","token_type":"Bearer","received":true}}
+POLICY_AFTER_TIGHTEN {"name":"Error","code":"egress_policy_blocked","message":"Metorial Magic Network: Remote URL is not allowed by the connection egress policy"}
+REFRESH_AFTER_TIGHTEN {"ok":true,"response":{"access_token":"B","token_type":"Bearer","received":true}}
