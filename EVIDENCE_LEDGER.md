@@ -14,6 +14,15 @@ Status vocabulary:
 
 ---
 
+## Disclosure timeline
+
+| UTC | Event |
+|---|---|
+| 2026-11-24T17:19:47Z | Disclosure email sent from `teycir@protonmail.com` to `security@metorial.com`, subject "Responsible disclosure: OAuth egress policy bypass in token refresh and token exchange (2 findings, reproducible)". The sent message (`.eml`, SHA-256 `c23a9e31408850f9b52a505d2917bb4f069db85fc5c255816248112a061f25a0`) carried `memorial-cve.zip` as an attachment; attachment delivery failed, so a text-only version was sent. |
+| 2026-11-24 (later) | `security@metorial.com` rejected as unknown address — that mailbox does not exist. Correct channel per https://metorial.com/support is `hey@metorial.com` (their docs direct security reports there with reproduction steps). Full ZIP (`memorial-cve.zip`, 19M) to be delivered via the corrected address. |
+
+---
+
 ## MTR-002 — OAuth refresh bypasses tenant egress policy
 
 **Status: REPRODUCED**
