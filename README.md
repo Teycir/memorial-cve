@@ -87,7 +87,6 @@ The harness variant is deliberately non-destructive: the mocks sit on `198.51.10
 - `ENVIRONMENT/` — pinned runtime and dependency versions.
 - `upstream-verify/` — unmodified vendor source at `981990d0`, for offline diffing.
 - `cna/vendor-notice-20261124T171947Z.eml`, `cna/vendor-notice-20261124T172728Z.eml` — both disclosure emails as sent (the first send and the resend to `hey@metorial.com`); linked from the [timeline](#timeline).
-- `cna/followup-draft-20261128.md` — unsent draft that delivers the evidence bundle, plus the checklist for sending it.
 - `SHA256SUMS` — integrity hashes for every pack file except itself and `upstream-verify/`.
 
 ## Disclosure record
@@ -97,7 +96,7 @@ The harness variant is deliberately non-destructive: the mocks sit on `198.51.10
 - **2026-11-24 17:27:28 UTC** — report re-sent to `hey@metorial.com`, message ID `<CCOqtU6CZG1FHVO6EVSIMKozOx1mcjN0f093rjYJC2QW1rD2krn8Yo0cuLcF43pFCPgpo-LCrqNKZBOLgNqPDZj7bu8WFvMzTDaZ2_fIrb4=@protonmail.com>`, delivered.
 - **2026-11-28** — no reply, acknowledgement or advisory recorded in this pack.
 
-**Correction.** The evidence ledger and earlier revisions of this README stated that the resend carried the full `memorial-cve.zip`. The archived message shows a `multipart/mixed` body containing only `text/html` — **no attachment, and no repository link**. The vendor received the write-up; the evidence bundle has not been delivered to `hey@metorial.com` as far as this pack can show. A follow-up carrying the ZIP (or a link to the published repository) is still outstanding; a draft is ready in [`cna/followup-draft-20261128.md`](cna/followup-draft-20261128.md) and has not been sent.
+**Correction.** The evidence ledger and earlier revisions of this README stated that the resend carried the full `memorial-cve.zip`. The archived message shows a `multipart/mixed` body containing only `text/html` — **no attachment, and no repository link**. The vendor received the write-up; the evidence bundle has not been delivered to `hey@metorial.com` as far as this pack can show. The vendor received the write-up only; no evidence bundle was delivered.
 
 Note: the repository, directory and attachment names use `memorial-cve` where the vendor is **Metorial**. The sent attachment cannot be renamed; the public repository name can.
 
