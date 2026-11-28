@@ -1,6 +1,6 @@
 # VulnCheck submission — Metorial OAuth egress policy bypasses
 
-Submission ID `9b27e637-75ff-4845-815a-59a7ae298671`, filed 2026-11-28. No acknowledgement text has been archived for this filing, unlike the open-multi-agent pack. Fields below are the values entered in the submission form.
+Submission ID `9b27e637-75ff-4845-815a-59a7ae298671`, filed 2026-11-28 11:53 and acknowledged as logged for review (see `vulncheck-acknowledgement-20261128.md`). Fields below are the values entered in the submission form.
 
 ## Vendor
 

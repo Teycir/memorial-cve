@@ -3,7 +3,7 @@
 **Target:** `metorial/metorial-platform` at `981990d00bc1cdd249825a50760da1c4df65ae92` (`dev`)  
 **Findings:** 2 reproduced (MTR-002, MTR-003), 1 inconclusive (MTR-001)  
 **Severity:** both reproduced findings rated Medium, CVSS 3.1 6.5 as stated in `REPORT.md`  
-**Status:** disclosed to the vendor on 2026-11-24; submitted to VulnCheck on 2026-11-28, tracking ID `9b27e637-75ff-4845-815a-59a7ae298671`; no CVE ID assigned; awaiting a response  
+**Status:** disclosed to the vendor on 2026-11-24; submitted to VulnCheck on 2026-11-28, tracking ID `9b27e637-75ff-4845-815a-59a7ae298671`, receipt acknowledged and logged for review; no CVE ID assigned; awaiting a response  
 **Scope:** local, non-destructive audit against Docker mock OAuth endpoints. No production or third-party requests.
 
 ## Contents
@@ -36,7 +36,8 @@ All times are UTC. Each row names the artifact that records it. The repository i
 | 2026-11-24, between 17:19:47 and 17:25:07 | `security@metorial.com` rejected as an unknown mailbox; `https://metorial.com/support` directs security reports to `hey@metorial.com` | `EVIDENCE_LEDGER.md`; bounded by the commit that first recorded the bounce |
 | 2026-11-24 17:27:28 | Report re-sent to `hey@metorial.com` — delivered, **text-only**: the archived message carries no attachment | [`cna/vendor-notice-20261124T172728Z.eml`](cna/vendor-notice-20261124T172728Z.eml) |
 | 2026-11-28 | Pack reviewed; this README, the contents index and the stored emails added | this README |
-| 2026-11-28 | Submitted to VulnCheck from this pack; tracking ID `9b27e637-75ff-4845-815a-59a7ae298671`. No CVE ID assigned | [`cna/vulncheck-submission.md`](cna/vulncheck-submission.md) |
+| 2026-11-28 11:53 | Submitted to VulnCheck from this pack; tracking ID `9b27e637-75ff-4845-815a-59a7ae298671` | [`cna/vulncheck-acknowledgement-20261128.md`](cna/vulncheck-acknowledgement-20261128.md) |
+| 2026-11-28 | VulnCheck acknowledged receipt — "logged for review", investigation pending. No CVE ID assigned | [`cna/vulncheck-acknowledgement-20261128.md`](cna/vulncheck-acknowledgement-20261128.md) |
 | 2026-11-28 | Report repository made public — **a manual visibility change by the reporter, made only after the VulnCheck form was submitted**; nothing was published automatically. The repo was private for the whole audit and the vendor correspondence, so none of this pack existed publicly before the submission | GitHub repository visibility; reporter |
 
 The bounce row carries a window rather than an instant: no message was archived for it, so its time is bounded by the commit that first recorded the bounce. The resend is stored in full — see the correction under [Disclosure record](#disclosure-record).
@@ -90,6 +91,7 @@ The harness variant is deliberately non-destructive: the mocks sit on `198.51.10
 - `upstream-verify/` — unmodified vendor source at `981990d0`, for offline diffing.
 - `cna/vendor-notice-20261124T171947Z.eml`, `cna/vendor-notice-20261124T172728Z.eml` — both disclosure emails as sent (the first send and the resend to `hey@metorial.com`); linked from the [timeline](#timeline).
 - `cna/vulncheck-submission.md` — the answer given to each VulnCheck submission-form field, so the filing can be reproduced.
+- `cna/vulncheck-acknowledgement-20261128.md` — the VulnCheck receipt acknowledgement, transcribed from the email (no `.eml` archived).
 - `SHA256SUMS` — integrity hashes for every pack file except itself and `upstream-verify/`.
 
 ## Disclosure record
