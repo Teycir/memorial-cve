@@ -33,11 +33,11 @@ All times are UTC. Each row names the artifact that records it.
 | 2026-11-24 17:02 | Report updated with both profiles | `REPORT.md` |
 | 2026-11-24 17:03 | Third verified run (run ID carries a random suffix) | `EVIDENCE/assertions-20261124T170312Z-2541320498.log` |
 | 2026-11-24 17:19 | Disclosure email sent to `security@metorial.com` from `teycir@protonmail.com`; attachment delivery failed, so a text-only message was sent | [`cna/vendor-notice-20261124T171947Z.eml`](cna/vendor-notice-20261124T171947Z.eml) |
-| 2026-11-24 (time not recorded) | `security@metorial.com` rejected as an unknown mailbox; `https://metorial.com/support` directs security reports to `hey@metorial.com` | `EVIDENCE_LEDGER.md` |
-| 2026-11-24 (time not recorded) | Full evidence ZIP re-sent to `hey@metorial.com` — delivered successfully | `EVIDENCE_LEDGER.md` |
+| 2026-11-24, between 17:19:47 and 17:25:07 | `security@metorial.com` rejected as an unknown mailbox; `https://metorial.com/support` directs security reports to `hey@metorial.com` | `EVIDENCE_LEDGER.md`; bounded by the commit that first recorded the bounce |
+| 2026-11-24 17:27:28 | Report re-sent to `hey@metorial.com` — delivered, **text-only**: the archived message carries no attachment | [`cna/vendor-notice-20261124T172728Z.eml`](cna/vendor-notice-20261124T172728Z.eml) |
 | 2026-11-28 | Pack reviewed; this README, the contents index and the stored email added | this README |
 
-Two rows carry no exact time because the only record is the ledger's "(later)" and no `.eml` exists for the resend. If an exact time is needed for a submission, take it from the sending mailbox rather than from this pack.
+The bounce row carries a window rather than an instant: no message was archived for it, so its time is bounded by the commit that first recorded the bounce. The resend is stored in full — see the correction under [Disclosure record](#disclosure-record).
 
 ## Findings
 
@@ -86,14 +86,17 @@ The harness variant is deliberately non-destructive: the mocks sit on `198.51.10
 - `PATCHES/` — harness-only patches needed to make the monorepo installable.
 - `ENVIRONMENT/` — pinned runtime and dependency versions.
 - `upstream-verify/` — unmodified vendor source at `981990d0`, for offline diffing.
-- `cna/vendor-notice-20261124T171947Z.eml` — the disclosure email as sent; linked from the [timeline](#timeline).
+- `cna/vendor-notice-20261124T171947Z.eml`, `cna/vendor-notice-20261124T172728Z.eml` — both disclosure emails as sent (the first send and the resend to `hey@metorial.com`); linked from the [timeline](#timeline).
 - `SHA256SUMS` — integrity hashes for every pack file except itself and `upstream-verify/`.
 
 ## Disclosure record
 
 - **2026-11-24 17:19 UTC** — email to `security@metorial.com` from `teycir@protonmail.com`, subject "Responsible disclosure: OAuth egress policy bypass in token refresh and token exchange (2 findings, reproducible)", message ID `<r1wu4eXBlGhfx5onA-gDeWD51SGcRuRamCqO9b7kIZx0lHGi85hv6bbWy3L0MQnMXRYSX5L-9Cg1uVWSYL2FoQGOTZ0tnN6oJMHxvcqDIOk=@protonmail.com>`. The attachment `memorial-cve.zip` was carried by the message stored here; delivery of the attachment failed, so a text-only version was sent.
-- **Later the same day** — that mailbox rejected as unknown. The channel published at `https://metorial.com/support` is `hey@metorial.com`; the full ZIP was re-sent there and accepted.
+- **2026-11-24, between 17:19:47 and 17:25:07 UTC** — that mailbox rejected as unknown. The channel published at `https://metorial.com/support` is `hey@metorial.com`.
+- **2026-11-24 17:27:28 UTC** — report re-sent to `hey@metorial.com`, message ID `<CCOqtU6CZG1FHVO6EVSIMKozOx1mcjN0f093rjYJC2QW1rD2krn8Yo0cuLcF43pFCPgpo-LCrqNKZBOLgNqPDZj7bu8WFvMzTDaZ2_fIrb4=@protonmail.com>`, delivered.
 - **2026-11-28** — no reply, acknowledgement or advisory recorded in this pack.
+
+**Correction.** The evidence ledger and earlier revisions of this README stated that the resend carried the full `memorial-cve.zip`. The archived message shows a `multipart/mixed` body containing only `text/html` — **no attachment, and no repository link**. The vendor received the write-up; the evidence bundle has not been delivered to `hey@metorial.com` as far as this pack can show. A follow-up carrying the ZIP (or a link to the published repository) is still outstanding.
 
 Note: the repository, directory and attachment names use `memorial-cve` where the vendor is **Metorial**. The sent attachment cannot be renamed; the public repository name can.
 

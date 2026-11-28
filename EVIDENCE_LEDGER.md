@@ -19,8 +19,8 @@ Status vocabulary:
 | UTC | Event |
 |---|---|
 | 2026-11-24T17:19:47Z | Disclosure email sent from `teycir@protonmail.com` to `security@metorial.com`, subject "Responsible disclosure: OAuth egress policy bypass in token refresh and token exchange (2 findings, reproducible)". The sent message (`.eml`, SHA-256 `c23a9e31408850f9b52a505d2917bb4f069db85fc5c255816248112a061f25a0`) carried `memorial-cve.zip` as an attachment; attachment delivery failed, so a text-only version was sent. |
-| 2026-11-24 (later) | `security@metorial.com` rejected as unknown address — that mailbox does not exist. Correct channel per https://metorial.com/support is `hey@metorial.com` (their docs direct security reports there with reproduction steps). |
-| 2026-11-24 (later) | Disclosure email re-sent to `hey@metorial.com` — **delivered successfully**, including the full `memorial-cve.zip` evidence package. Disclosure now in Metorial's hands; awaiting acknowledgment. |
+| 2026-11-24, between 17:19:47Z and 17:25:07Z | `security@metorial.com` rejected as unknown address — that mailbox does not exist. Correct channel per https://metorial.com/support is `hey@metorial.com` (their docs direct security reports there with reproduction steps). No message archived for the bounce; the time is bounded by the commit that first recorded it. |
+| 2026-11-24T17:27:28Z | Disclosure email re-sent to `hey@metorial.com` — **delivered successfully**. Archived message (`.eml`, SHA-256 `0c47e801e941a71e2c11b5128de4ec0b29e1ca54d4a92431fa542406d8dd1fdd`) is `multipart/mixed` carrying only `text/html`: **no attachment was included**, so the evidence ZIP was not delivered with it. Corrected 2026-11-28 from the archived message. |
 
 ---
 
