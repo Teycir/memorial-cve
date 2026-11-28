@@ -37,7 +37,7 @@ All times are UTC. Each row names the artifact that records it. The repository i
 | 2026-11-24 17:27:28 | Report re-sent to `hey@metorial.com` — delivered, **text-only**: the archived message carries no attachment | [`cna/vendor-notice-20261124T172728Z.eml`](cna/vendor-notice-20261124T172728Z.eml) |
 | 2026-11-28 | Pack reviewed; this README, the contents index and the stored emails added | this README |
 | 2026-11-28 | Submitted to VulnCheck from this pack; tracking ID `9b27e637-75ff-4845-815a-59a7ae298671`. No CVE ID assigned | [`cna/vulncheck-submission.md`](cna/vulncheck-submission.md) |
-| 2026-11-28 | Report repository made public — **only after the VulnCheck form was submitted**. It was private for the whole audit and the vendor correspondence, so nothing in this pack was published before the submission | GitHub repository visibility |
+| 2026-11-28 | Report repository made public — **a manual visibility change by the reporter, made only after the VulnCheck form was submitted**; nothing was published automatically. The repo was private for the whole audit and the vendor correspondence, so none of this pack existed publicly before the submission | GitHub repository visibility; reporter |
 
 The bounce row carries a window rather than an instant: no message was archived for it, so its time is bounded by the commit that first recorded the bounce. The resend is stored in full — see the correction under [Disclosure record](#disclosure-record).
 
