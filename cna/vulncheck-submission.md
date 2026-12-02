@@ -46,7 +46,7 @@ Commit `981990d0` under two dependency profiles — declared `axios@1.21.1` / `f
 
 - 2026-11-28 11:53 — submitted; case `9b27e637-75ff-4845-815a-59a7ae298671` covers both MTR-002 and MTR-003; intake acknowledgement only. No CVE ID reserved.
 - 2026-12-02 — status/deadline email sent to `disclosure@vulncheck.com`: the case has no CVE reservation and no written status; reply requested by **2026-12-04T12:00:00Z** to confirm/decline/redirect. Assignment only — vendor notification and coordination were handled by the reporter. **Reply received 2026-12-02** — see next entry.
-- 2026-12-02 — **VulnCheck replied 2026-12-02** (Josh Bressers, Vulnerability Analyst): substantial backlog; "We will issue IDs for your submissions when we get to them in our queue"; asked that no deadlines be set. No reservation, no ETA, no decline — the case is claimed, so the MITRE fallback is parked and the 2026-12-04 deadline is moot. The MITRE path is parked for this case; the 2026-12-04 date no longer applies.
+- 2026-12-02 — **VulnCheck replied 2026-12-02** (Josh Bressers, Vulnerability Analyst): substantial backlog; "We will issue IDs for your submissions when we get to them in our queue"; asked that no deadlines be set. No reservation, no ETA, no decline — the case is claimed, no reply will be sent; the MITRE CNA-LR submission proceeds at 2026-12-04T12:00Z with this reply quoted. No reply will be sent to VulnCheck; the MITRE CNA-LR submission proceeds at 2026-12-04T12:00Z with this reply quoted.
 
 ## Reporter
 
