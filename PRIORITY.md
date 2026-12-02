@@ -30,7 +30,8 @@ the research even if the same issue is reported again.
 ## Independent timestamps
 
 - Wayback Machine snapshot 2026-12-02T20:25:43Z: <https://web.archive.org/web/20261202202543/https://github.com/Teycir/memorial-cve>
-- Software Heritage save requested 2026-12-02T20:24:54Z; task pending at time of writing: <https://archive.softwareheritage.org/api/1/origin/save/2718650/>
+- Software Heritage full visit 2026-12-02T21:00:15Z: `swh:1:snp:5b5bbab0c8340be760500c80ecf4942dd2822a06` — <https://archive.softwareheritage.org/swh:1:snp:5b5bbab0c8340be760500c80ecf4942dd2822a06>
+- Archived Wayback capture committed under `priority-anchors/` (sha256 pinned in `priority-anchors/VERIFY.md`); its SHA-1 Base32 equals the CDX digest `XS64P7DR22BOCB5MJTU4P5P2AXDH57EO`.
 
 ## Not claimed
 
