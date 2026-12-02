@@ -27,6 +27,11 @@ the research even if the same issue is reported again.
 - The commit history of this repository carries the disclosure timeline, and the advisory
   hash above pins the text a CNA can reference.
 
+## Independent timestamps
+
+- Wayback Machine snapshot 2026-12-02T20:25:43Z: <https://web.archive.org/web/20261202202543/https://github.com/Teycir/memorial-cve>
+- Software Heritage save requested 2026-12-02T20:24:54Z; task pending at time of writing: <https://archive.softwareheritage.org/api/1/origin/save/2718650/\>
+
 ## Not claimed
 
 - No CVE ID, no GHSA, and no vendor acknowledgement of the finding itself.
