@@ -2,15 +2,15 @@
   "schema": "cve-repo-advisory/1",
   "repo": "Teycir/memorial-cve",
   "as_of": "2026-12-07",
-  "source_of_truth": "This repository's own files. Null means not recorded here; never infer or invent values.",
+  "source_of_truth": "This repository's own files, and the published CVE record for the CVE ID, affected range and fixed version. Null means not recorded here; never infer or invent values.",
   "title": "Metorial platform: OAuth egress-policy bypass on token refresh and cross-host redirect",
   "product": {
     "name": "metorial/metorial-platform (`dev` @ 981990d00bc1cdd249825a50760da1c4df65ae92; no tagged release)",
     "upstream": "https://github.com/metorial/metorial-platform"
   },
   "summary": "Local, non-destructive audit against Docker mock OAuth endpoints: OAuth refresh bypasses the tenant egress policy (MTR-002) and the token exchange follows a cross-host redirect without a policy re-check (MTR-003).",
-  "affected": "`dev` @ 981990d00bc1cdd249825a50760da1c4df65ae92",
-  "fix_status": "NOT FIXED (MTR-002, MTR-003) (FIX_STATUS.md)",
+  "affected": "CVE record: commit 7d5d360 before 8cfba7b. Repository verification: `dev` @ 981990d00bc1cdd249825a50760da1c4df65ae92",
+  "fix_status": "MTR-002, MTR-003 fixed in commit 8cfba7b per the CVE-2026-145357 record. Older notes here (NOT FIXED (MTR-002, MTR-003) (FIX_STATUS.md)) predate it.",
   "cwe": [],
   "findings": [
     {
@@ -21,8 +21,8 @@
       "cvss_score": 6.5,
       "cvss_vector": null,
       "cwe": [],
-      "cve": null,
-      "status": "REPRODUCED",
+      "cve": "CVE-2026-145357",
+      "status": "Fixed in commit 8cfba7b per the CVE record",
       "note": null
     },
     {
@@ -33,8 +33,8 @@
       "cvss_score": 6.5,
       "cvss_vector": null,
       "cwe": [],
-      "cve": null,
-      "status": "REPRODUCED",
+      "cve": "CVE-2026-145357",
+      "status": "Fixed in commit 8cfba7b per the CVE record",
       "note": null
     },
     {
@@ -51,14 +51,17 @@
     }
   ],
   "cve": {
-    "ids": [],
-    "status": "None assigned (PRIORITY.md)"
+    "ids": [
+      "CVE-2026-145357"
+    ],
+    "status": "Published 2026-12-04 by VulnCheck, credited to teycirb; covers MTR-002, MTR-003. Source: https://www.cve.org/CVERecord?id=CVE-2026-145357"
   },
   "related_cves": [],
-  "disclosure": "Vendor notified 2026-11-24; VulnCheck case 9b27e637-75ff-4845-815a-59a7ae298671 acknowledged 2026-11-28 ('logged for review'), no CVE ID reserved",
-  "status": "No CVE assigned; unfixed; VulnCheck case open.",
+  "disclosure": "As recorded before publication: Vendor notified 2026-11-24; VulnCheck case 9b27e637-75ff-4845-815a-59a7ae298671 acknowledged 2026-11-28 ('logged for review'), no CVE ID reserved",
+  "status": "CVE-2026-145357 published 2026-12-04; fixed in commit 8cfba7b.",
   "notes": [
-    "Directory names are uppercase (DISCLOSURE, EVIDENCE, FINDINGS, PATCHES, TESTS); the main report is REPORT.md."
+    "Directory names are uppercase (DISCLOSURE, EVIDENCE, FINDINGS, PATCHES, TESTS); the main report is REPORT.md.",
+    "The CVE ID comes from the published CVE record. Where README.md, PRIORITY.md or other files here say none is assigned, they predate the record."
   ],
   "files": {
     "readme": "README.md",
