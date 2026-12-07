@@ -1,0 +1,87 @@
+{
+  "schema": "cve-repo-advisory/1",
+  "repo": "Teycir/memorial-cve",
+  "as_of": "2026-12-07",
+  "source_of_truth": "This repository's own files. Null means not recorded here; never infer or invent values.",
+  "title": "Metorial platform: OAuth egress-policy bypass on token refresh and cross-host redirect",
+  "product": {
+    "name": "metorial/metorial-platform (`dev` @ 981990d00bc1cdd249825a50760da1c4df65ae92; no tagged release)",
+    "upstream": "https://github.com/metorial/metorial-platform"
+  },
+  "summary": "Local, non-destructive audit against Docker mock OAuth endpoints: OAuth refresh bypasses the tenant egress policy (MTR-002) and the token exchange follows a cross-host redirect without a policy re-check (MTR-003).",
+  "affected": "`dev` @ 981990d00bc1cdd249825a50760da1c4df65ae92",
+  "fix_status": "NOT FIXED (MTR-002, MTR-003) (FIX_STATUS.md)",
+  "cwe": [],
+  "findings": [
+    {
+      "id": "MTR-002",
+      "title": "OAuth refresh bypasses tenant egress policy",
+      "severity": "Medium",
+      "cvss_version": "3.1",
+      "cvss_score": 6.5,
+      "cvss_vector": null,
+      "cwe": [],
+      "cve": null,
+      "status": "REPRODUCED",
+      "note": null
+    },
+    {
+      "id": "MTR-003",
+      "title": "OAuth token exchange follows cross-host redirect without policy re-check",
+      "severity": "Medium",
+      "cvss_version": "3.1",
+      "cvss_score": 6.5,
+      "cvss_vector": null,
+      "cwe": [],
+      "cve": null,
+      "status": "REPRODUCED",
+      "note": null
+    },
+    {
+      "id": "MTR-001",
+      "title": "Possible DNS resolver split between Bun transport and Node policy check",
+      "severity": "N/A",
+      "cvss_version": null,
+      "cvss_score": null,
+      "cvss_vector": null,
+      "cwe": [],
+      "cve": null,
+      "status": "INCONCLUSIVE",
+      "note": null
+    }
+  ],
+  "cve": {
+    "ids": [],
+    "status": "None assigned (PRIORITY.md)"
+  },
+  "related_cves": [],
+  "disclosure": "Vendor notified 2026-11-24; VulnCheck case 9b27e637-75ff-4845-815a-59a7ae298671 acknowledged 2026-11-28 ('logged for review'), no CVE ID reserved",
+  "status": "No CVE assigned; unfixed; VulnCheck case open.",
+  "notes": [
+    "Directory names are uppercase (DISCLOSURE, EVIDENCE, FINDINGS, PATCHES, TESTS); the main report is REPORT.md."
+  ],
+  "files": {
+    "readme": "README.md",
+    "reports": [
+      "REPORT.md"
+    ],
+    "status_records": [
+      "PRIORITY.md",
+      "FIX_STATUS.md"
+    ],
+    "poc": [],
+    "evidence": [
+      "EVIDENCE/"
+    ],
+    "submission": [
+      "cna/"
+    ],
+    "disclosure": [
+      "DISCLOSURE/"
+    ],
+    "assigned_cve_records": [],
+    "checksums": [
+      "SHA256SUMS"
+    ]
+  }
+}
